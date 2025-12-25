@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  background: linear-gradient(to right, #ff0a7a, #6a007a);
+  color: white;
+  font-family: 'Poppins', sans-serif;
+}
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 70px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo img {
+  width: 45px;
+}
+
+.logo span {
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.menu {
+  list-style: none;
+  display: flex;
+  align-items: center;
+  gap: 35px;
+}
+
+.signup {
+  background: white;
+  color: #7a007a;
+  border: none;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 80px;
+}
+
+.hero-left img {
+  width: 480px;
+}
+
+.hero-right {
+  max-width: 420px;
+  text-align: right;
+}
+
+.hero-right h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 70px;
+}
+
+.hero-right h2 {
+  font-size: 36px;
+  letter-spacing: 8px;
+  font-weight: 300;
+  margin-bottom: 20px;
+}
+
+.hero-right p {
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 30px;
+}
+
+.cta {
+  background: #b000b5;
+  border: none;
+  padding: 14px 32px;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+footer {
+  text-align: center;
+  font-size: 13px;
+  opacity: 0.8;
+  margin-bottom: 20px;
+}
